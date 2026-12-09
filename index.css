@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: #0f172a; /* Custom elegant dark state background */
+  color: #f8fafc;
+  overflow: hidden; /* Prevent default scrolling as we implement our own infinite canvas */
+}
+
+/* Collaborative Grid background styling */
+.canvas-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+}
+
+/* Custom interactive scrollbars for modern panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 99px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 99px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Selection and Drag feedback classes */
+.dragging {
+  cursor: grabbing !important;
+  user-select: none;
+}
+
+.pan-active {
+  cursor: grab;
+}
+
+.pan-grabbing {
+  cursor: grabbing !important;
+}
+
+/* Sticky note beautiful box-shadow glow */
+.sticky-glow {
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5), 0 1px 3px rgba(255, 255, 255, 0.1) inset;
+  transition: transform 0.15s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sticky-glow:hover {
+  transform: translateY(-2px) scale(1.01);
+  box-shadow: 0 20px 35px -15px rgba(0, 0, 0, 0.6), 0 1px 4px rgba(255, 255, 255, 0.15) inset;
+}

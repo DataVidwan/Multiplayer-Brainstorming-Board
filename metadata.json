@@ -1,0 +1,8 @@
+{
+  "name": "Multiple Brain Storming Board",
+  "description": "A real-time collaborative brainstorming board on an infinite canvas with live upvoted sidebar, synchronized sticky notes, and active cursor positioning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
