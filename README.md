@@ -63,3 +63,4 @@ http://localhost:3000
 4. Enter a different name and the same room code (`DESIGN-101`).
 5. Move your mouse or create/upvote sticky notes to see live real-time updates and cursor movements across both windows!
 # Multiplayer-Brainstorming-Board
+Made with ❤️ at Data Vidwan!
